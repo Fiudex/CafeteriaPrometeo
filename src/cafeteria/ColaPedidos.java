@@ -1,3 +1,5 @@
+package cafeteria;
+
 import java.util.LinkedList;
 import java.util.NoSuchElementException;
 import java.util.Queue;
@@ -10,17 +12,25 @@ import java.util.Queue;
  *
  * Funciona en orden FIFO (First In, First Out): el primer ticket que entra
  * es el primero que se atiende, como la cola de una cafetería real.
+ *
+ * @author Jesús Carrión Martín
+ * @version 1.0
  */
 public class ColaPedidos {
 
     private Queue<Ticket> pendientes;
 
+    /**
+     * Crea una cola vacía.
+     */
     public ColaPedidos() {
         pendientes = new LinkedList<>();
     }
 
     /**
      * Añade un ticket al FINAL de la cola.
+     *
+     * @param ticket ticket que se añade; si es nulo no se añade
      */
     public void agregarTicket(Ticket ticket) {
         if (ticket == null) {
@@ -57,16 +67,28 @@ public class ColaPedidos {
     }
 
     /**
-     * Muestra el siguiente ticket SIN sacarlo de la cola (peek).
+     * Devuelve el siguiente ticket SIN sacarlo de la cola (peek).
+     *
+     * @return siguiente ticket, o null si la cola está vacía
      */
     public Ticket verSiguiente() {
         return pendientes.peek();
     }
 
+    /**
+     * Devuelve cuántos tickets quedan por atender.
+     *
+     * @return número de tickets pendientes
+     */
     public int getNumeroPendientes() {
         return pendientes.size();
     }
 
+    /**
+     * Indica si no quedan tickets pendientes.
+     *
+     * @return true si la cola está vacía
+     */
     public boolean estaVacia() {
         return pendientes.isEmpty();
     }

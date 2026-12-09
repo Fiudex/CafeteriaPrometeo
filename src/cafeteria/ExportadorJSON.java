@@ -1,3 +1,5 @@
+package cafeteria;
+
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonArray;
@@ -16,13 +18,26 @@ import java.nio.charset.StandardCharsets;
  * Se construye el JSON "a mano" con JsonObject y JsonArray para elegir
  * exactamente qué datos aparecen (cliente, camarero, productos y total),
  * en vez de volcar el objeto Ticket entero con todos sus atributos.
+ *
+ * @author Jesús Carrión Martín
+ * @version 1.0
  */
 public class ExportadorJSON {
 
+    /**
+     * Crea un exportador de tickets a JSON.
+     */
+    public ExportadorJSON() {
+    }
+
+    /** Nombre del fichero que se genera si no se indica otro. */
     public static final String ARCHIVO_POR_DEFECTO = "ticket.json";
 
     /**
      * Genera ticket.json con los datos del ticket.
+     *
+     * @param ticket ticket que se quiere exportar
+     * @return true si se ha escrito correctamente
      */
     public boolean exportarTicket(Ticket ticket) {
         return exportarTicket(ticket, ARCHIVO_POR_DEFECTO);

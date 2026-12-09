@@ -1,3 +1,5 @@
+package cafeteria;
+
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.File;
@@ -11,8 +13,17 @@ import java.io.IOException;
  * Los tickets se almacenan en un archivo de texto llamado "tickets.txt".
  * De esta forma el historial permanece disponible aunque cerremos el programa
  * y volvamos a ejecutarlo más tarde.
+ *
+ * @author Jesús Carrión Martín
+ * @version 1.0
  */
 public class GestorTickets {
+
+    /**
+     * Crea un gestor que trabaja con el archivo tickets.txt.
+     */
+    public GestorTickets() {
+    }
 
     private static final String NOMBRE_ARCHIVO = "tickets.txt";
 
@@ -22,6 +33,7 @@ public class GestorTickets {
      * FileWriter con el parámetro true trabaja en modo "añadir", por lo que
      * no borra los tickets guardados anteriormente.
      *
+     * @param ticket ticket que se guarda (debe tener al menos un producto)
      * @return true si se ha guardado correctamente
      */
     public boolean guardarTicket(Ticket ticket) {
