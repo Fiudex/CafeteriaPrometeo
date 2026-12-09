@@ -1,3 +1,5 @@
+package cafeteria;
+
 /**
  * Clase base que representa un producto de la cafetería.
  *

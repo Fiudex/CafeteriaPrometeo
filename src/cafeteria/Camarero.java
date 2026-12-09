@@ -1,3 +1,5 @@
+package cafeteria;
+
 /**
  * Representa al empleado que atiende el ticket.
  */

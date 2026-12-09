@@ -1,3 +1,5 @@
+package cafeteria;
+
 /**
  * Clase hija de Producto que representa una bebida.
  */

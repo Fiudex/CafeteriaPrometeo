@@ -1,3 +1,5 @@
+package cafeteria;
+
 /**
  * Interfaz que define el comportamiento de un objeto al que se le puede
  * aplicar un descuento porcentual.

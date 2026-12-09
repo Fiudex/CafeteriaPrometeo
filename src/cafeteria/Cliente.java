@@ -1,3 +1,5 @@
+package cafeteria;
+
 /**
  * Representa al cliente que realiza la compra.
  */
