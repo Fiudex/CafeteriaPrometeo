@@ -1,0 +1,15 @@
+# Compilados de Maven
+target/
+
+# Archivos de IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Archivos que genera el programa al ejecutarse
+tickets.txt
+ticket.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
