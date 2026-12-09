@@ -55,7 +55,7 @@ En **IntelliJ IDEA**: *File → Open* → elegir la carpeta (detecta el `pom.xml
 
 ## Autoría
 
-**Jesús Carrión Martín** — 1º DAM, Prometeo by thePower (módulo Entornos de Desarrollo).
+**Jesús Carrión Martín** — DAM, Prometeo by thePower (módulo Entornos de Desarrollo).
 
 ## Licencia
 
