@@ -10,9 +10,24 @@ import java.util.Scanner;
  * cinco novedades (ArrayList, HashMap, Queue, excepciones y JSON). Después
  * se puede abrir el menú interactivo de la EC1, que se conserva y además
  * incluye dos opciones nuevas: eliminar producto y exportar a JSON.
+ *
+ * @author Jesús Carrión Martín
+ * @version 1.0
  */
 public class Main {
 
+    /**
+     * Constructor privado: Main solo contiene métodos estáticos y no se instancia.
+     */
+    private Main() {
+    }
+
+    /**
+     * Punto de entrada del programa: ejecuta la demostración y, si el
+     * usuario quiere, abre el menú interactivo.
+     *
+     * @param args argumentos de línea de comandos (no se usan)
+     */
     public static void main(String[] args) {
 
         Scanner teclado = new Scanner(System.in);

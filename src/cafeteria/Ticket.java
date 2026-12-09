@@ -8,11 +8,14 @@ import java.util.ArrayList;
  * Esta clase utiliza composición porque contiene un Cliente, un Camarero y
  * una lista de objetos Producto.
  *
- * EC2: el array de productos se ha sustituido por un ArrayList<Producto>.
+ * EC2: el array de productos se ha sustituido por un {@code ArrayList<Producto>}.
  * Ventajas frente al array:
  *  - No hay que indicar una capacidad máxima: la lista crece sola.
  *  - Ya no hace falta un contador manual: productos.size() nos dice cuántos hay.
  *  - Se pueden eliminar elementos fácilmente con remove().
+ *
+ * @author Jesús Carrión Martín
+ * @version 1.0
  */
 public class Ticket {
 
@@ -38,26 +41,56 @@ public class Ticket {
         this.productos = new ArrayList<>();
     }
 
+    /**
+     * Devuelve el número único del ticket.
+     *
+     * @return número del ticket
+     */
     public int getNumeroTicket() {
         return numeroTicket;
     }
 
+    /**
+     * Devuelve el cliente del ticket.
+     *
+     * @return cliente asociado
+     */
     public Cliente getCliente() {
         return cliente;
     }
 
+    /**
+     * Cambia el cliente del ticket.
+     *
+     * @param cliente nuevo cliente
+     */
     public void setCliente(Cliente cliente) {
         this.cliente = cliente;
     }
 
+    /**
+     * Devuelve el camarero que atiende el ticket.
+     *
+     * @return camarero asociado
+     */
     public Camarero getCamarero() {
         return camarero;
     }
 
+    /**
+     * Cambia el camarero del ticket.
+     *
+     * @param camarero nuevo camarero
+     */
     public void setCamarero(Camarero camarero) {
         this.camarero = camarero;
     }
 
+    /**
+     * Devuelve la lista de productos del ticket.
+     *
+     * @return lista de productos (una entrada por unidad)
+     */
     public ArrayList<Producto> getProductos() {
         return productos;
     }
@@ -65,6 +98,8 @@ public class Ticket {
     /**
      * Se mantiene este método de la EC1 para no romper el resto del código,
      * pero ahora simplemente devuelve el tamaño de la lista.
+     *
+     * @return número de productos del ticket
      */
     public int getContadorProductos() {
         return productos.size();
@@ -74,6 +109,8 @@ public class Ticket {
      * Añade un producto al ticket tantas veces como indique la cantidad.
      * Por ejemplo, 2 cafés = el objeto Café aparece 2 veces en la lista.
      *
+     * @param producto producto que se añade
+     * @param cantidad número de unidades (mayor que 0)
      * @return true si se añade correctamente; false en caso contrario
      */
     public boolean agregarProducto(Producto producto, int cantidad) {
@@ -90,6 +127,9 @@ public class Ticket {
 
     /**
      * Versión cómoda para añadir una sola unidad (sobrecarga de métodos).
+     *
+     * @param producto producto que se añade
+     * @return true si se añade correctamente
      */
     public boolean agregarProducto(Producto producto) {
         return agregarProducto(producto, 1);
@@ -119,6 +159,7 @@ public class Ticket {
     /**
      * Elimina la primera unidad de un producto buscándolo por su nombre.
      *
+     * @param nombre nombre del producto (no distingue mayúsculas)
      * @return true si se ha encontrado y eliminado
      */
     public boolean eliminarProducto(String nombre) {
@@ -134,6 +175,8 @@ public class Ticket {
     /**
      * Recorre la lista con un for-each y suma el precio de cada producto
      * con su IVA (igual que en la EC1).
+     *
+     * @return importe total con IVA
      */
     public double calcularTotal() {
         double total = 0;
@@ -150,6 +193,8 @@ public class Ticket {
      *
      * Tener este método separado resulta útil porque el mismo texto se puede
      * mostrar en consola y también guardar en un archivo.
+     *
+     * @return texto completo del ticket
      */
     public String generarTextoTicket() {
         StringBuilder texto = new StringBuilder();
